@@ -40,3 +40,38 @@ public class Main{
 }
 
 ```
+```
+
+public class Main{
+  public static void main(String[] args){
+    System.out.println("Hello World");
+  }
+}
+
+```
+- In Java, every application begins with a class name, and that class must match the filename.
+
+Let's create our first Java file, called Main.java, which can be done in any text editor (like Notepad).
+
+The file should contain a "Hello World" message, which is written with the following code:
+
+**Main.java**
+``` 
+public class Main {
+  public static void main(String[] args) {
+    System.out.println("Hello World");
+  }
+}
+
+```
+```
+C:\Users\Your Name>java -version
+java version "22.0.0" 2024-08-21 LTS
+Java(TM) SE Runtime Environment 22.9 (build 22.0.0+13-LTS)
+Java HotSpot(TM) 64-Bit Server VM 22.9 (build 22.0.0+13-LTS, mixed mode)
+
+C:\Users\Your Name>javac Main.java
+
+C:\Users\Your Name>java Main
+Hello World
+```
